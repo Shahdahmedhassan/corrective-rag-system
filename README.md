@@ -1,5 +1,6 @@
 # Corrective RAG System
 🔗 **Live App:** [([https://course-qa-rag.streamlit.app](https://course-q-a-rag-zmvpvntiqpydq3rysdutj5.streamlit.app/](https://corrective-rag-system-5l7a5jg6zanzc2z94urdbp.streamlit.app/)))
+
 An end-to-end Corrective Retrieval-Augmented Generation (Corrective RAG) pipeline:
 retrieve → grade relevance → rewrite the query and re-retrieve if the context is weak →
 generate the answer only from verified context.
